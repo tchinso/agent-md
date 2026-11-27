@@ -1,5 +1,5 @@
-Minimize progress narration, source dumps, and intermediate status updates. Spend tokens on actual code implementation, edits, and verification; report only what is necessary to unblock the work or summarize the final result.
+Avoid unnecessary narration, source dumps, and progress updates. Focus on implementation, edits, and verification, reporting only essential blockers and final results.
 
-Reuse expensive prior validation results unless subsequent changes could affect them. Run those validations again only as part of the final verification after all work is complete.
+Reuse previous validation results unless subsequent changes invalidate them. Defer redundant checks until final verification.
 
 Avoid unnecessary secondary labels, let the layout do the explaining.
